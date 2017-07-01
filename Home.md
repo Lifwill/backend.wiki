@@ -1,6 +1,6 @@
-Welcome to the backend wiki!
+# Ongoing task
 
-set babel when start
+set babel and gulp
 
-01.07.2017
+# 01.07.2017
 Creation of project
