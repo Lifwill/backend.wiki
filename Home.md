@@ -4,6 +4,6 @@
 
 # Ongoing task
 
-set babel and gulp
+reuse old express / mongoose / passport code
 
 # [Development History](https://github.com/Lifwill/backend/wiki/history)
