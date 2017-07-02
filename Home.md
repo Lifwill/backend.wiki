@@ -6,5 +6,4 @@
 
 set babel and gulp
 
-# 01.07.2017
-Creation of project
+# [History](https://github.com/Lifwill/backend/wiki/history)
