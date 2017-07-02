@@ -6,4 +6,4 @@
 
 set babel and gulp
 
-# [History](https://github.com/Lifwill/backend/wiki/history)
+# [Development History](https://github.com/Lifwill/backend/wiki/history)
