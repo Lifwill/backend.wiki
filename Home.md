@@ -7,5 +7,13 @@
 # Ongoing task
 
 eslint integration
+i18n
+api tests (postman ?)
+
+# Ongoing dev
+
+lost my password / reset password
+email validation
+
 
 # [Development History](https://github.com/Lifwill/backend/wiki/history)
