@@ -15,7 +15,14 @@
 # Ongoing dev
 
 * lost my password / reset password
-*  email validation
+* email validation
+
+#Ongoing tests
+* signup
+* signup wrong parameters
+* signup user already exists
+* login wrong parameters
+* login no
 
 
 # [Development History](https://github.com/Lifwill/backend/wiki/history)
