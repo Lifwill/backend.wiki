@@ -6,14 +6,15 @@
 
 # Ongoing task
 
-eslint integration
-i18n
-api tests (postman ?)
+* eslint integration
+* i18n
+* api tests (postman ?)
+* use restify ? 
 
 # Ongoing dev
 
-lost my password / reset password
-email validation
+* lost my password / reset password
+*  email validation
 
 
 # [Development History](https://github.com/Lifwill/backend/wiki/history)
