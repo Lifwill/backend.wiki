@@ -1,3 +1,6 @@
+# 17.07.2017
+* fix a bug
+* begin to work on jwt stuff (to make application really restfull)
 # 10.07.2017
 * finally passport works. It is now possible to log in
 # 02.07.2017
