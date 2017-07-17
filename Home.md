@@ -10,6 +10,7 @@
 * i18n
 * api tests (postman ?)
 * use restify ? 
+* use jwt
 
 # Ongoing dev
 
