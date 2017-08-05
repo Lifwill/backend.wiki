@@ -1,3 +1,6 @@
+# 5.08.2017
+* remove completely passport
+* use JWT as authentication system
 # 17.07.2017
 * fix a bug
 * begin to work on jwt stuff (to make application really restfull)
