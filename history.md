@@ -1,3 +1,7 @@
+# 10.08.2017
+* Add a new mailer system
+* prepare for email validation
+* Add specific config in devConfig.js loaded by gulp
 # 5.08.2017
 * remove completely passport
 * use JWT as authentication system
