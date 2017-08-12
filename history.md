@@ -1,3 +1,7 @@
+# 12.08.2017
+* Use airbnb eslint validation
+* Adapt code to eslint validation
+* Use stage-3 babel presets
 # 10.08.2017
 * Add a new mailer system
 * prepare for email validation
