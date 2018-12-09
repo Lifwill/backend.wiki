@@ -1,3 +1,7 @@
+# 09.12.2018
+* Resume project
+* Make it work again
+* add postman collection to ease future dev
 # 12.08.2017
 * Use airbnb eslint validation
 * Adapt code to eslint validation
